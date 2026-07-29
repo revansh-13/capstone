@@ -1,17 +1,28 @@
 # Capstone Project
 
-> One-sentence description of what this app does and who it's for.
+> Full-stack TypeScript web application (React + Vite frontend, Express backend). The specific problem domain is yet to be defined.
 
 ## Overview
 
-<!-- 2-3 sentences: the problem this solves, and the core idea of the solution. -->
+This repo is the starting scaffold for a full-stack web app. The tech stack, project structure, and development conventions are chosen and documented — the next step is to pick a problem to solve and start building. See [CLAUDE.md](./CLAUDE.md) for coding conventions.
 
 ## Tech Stack
 
 - **Frontend:** React + TypeScript (Vite)
 - **Backend:** Node.js + Express + TypeScript
 - **Database:** TBD
-- **Other:** TBD
+- **Language:** TypeScript (shared across frontend and backend)
+
+## Project Structure
+
+```
+├── CLAUDE.md        # conventions for AI-assisted development
+├── LICENSE          # MIT license
+├── README.md
+└── .gitignore
+```
+
+*Source code will go under `src/client/`, `src/server/`, and `src/shared/` as development progresses.*
 
 ## Getting Started
 
@@ -28,25 +39,21 @@ cd capstone
 npm install
 ```
 
-### Running locally
+> **Note:** The project scaffold (`package.json`, config files, etc.) is not yet created. The commands above are the intended workflow once scaffolding is in place.
 
-```bash
-npm run dev
-```
+## Status
 
-## Project Structure
-├── src/          # application source
-├── CLAUDE.md     # conventions for AI-assisted development
-└── README.md
+Early-stage — no application code exists yet, only repository configuration and documentation.
 
 ## Roadmap
 
-- [ ] Define core feature set
-- [ ] Set up backend API
-- [ ] Set up frontend scaffold
+- [ ] Define application purpose and feature set
+- [ ] Scaffold project (package.json, tsconfig, Vite config, Express app)
+- [ ] Build backend API
+- [ ] Build frontend UI
 - [ ] Add tests
 - [ ] Deploy
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](./LICENSE) for details.
+MIT — see [LICENSE](./LICENSE).
