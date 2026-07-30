@@ -17,6 +17,17 @@ A full-stack web app. See README.md for the current feature overview.
 
 ## Conventions
 
+## Rules Learned (from FE-05 drill)
+
+- Forms must validate all required fields before allowing submission — never 
+  rely on partial validation (e.g. only checking email format while ignoring 
+  empty name/message fields).
+- Every form must announce validation errors to screen readers using 
+  aria-live or aria-describedby, not just visual error text.
+- Any new component that handles user input must ship with tests covering: 
+  valid input, each required-field-empty case, and each stated validation 
+  rule — written and run before the task is considered done.
+
 ### Commits
 
 Use Conventional Commits (https://www.conventionalcommits.org/):
